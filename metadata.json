@@ -1,0 +1,6 @@
+{
+  "name": "Happy Kid Adventure",
+  "description": "A joyful rainbow alphabet puzzle game for kids with letter matching, spelling words, ABC train, and spoken phonics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
